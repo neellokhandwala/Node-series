@@ -1,0 +1,9 @@
+20260214	22:46:42	87f6cdf9-09ea-46c9-8eb8-2dadbf53c1f4	Error: ENOENT: no such file or directory, stat 'C:\Users\Admin\Downloads\node-series\views\subdir\test.html'
+20260215	00:21:52	42d6c93e-5638-4caf-b09b-a30b071adeb4	TypeError: Cannot read properties of undefined (reading 'firstname')
+20260215	00:22:30	e4db1a2f-11f3-4d7b-9d99-97db0c231755	TypeError: Cannot read properties of undefined (reading 'firstname')
+20260215	00:27:21	090211a7-1418-47f5-9951-b1fe4a94662c	SyntaxError: Unexpected token 'N', ..."rstname": Neel, "las"... is not valid JSON
+20260217	20:13:19	60cb3f14-583a-4e23-b3a0-ce768f04d6de	TypeError: Cannot read properties of undefined (reading 'firstname')
+20260217	20:15:48	b204275b-579f-46af-9af0-c5119bbc2ce9	TypeError: Cannot read properties of undefined (reading 'firstname')
+20260217	20:16:06	055fc534-94e0-4043-b7bf-097b1dbfaf5b	TypeError: Cannot read properties of undefined (reading 'firstname')
+20260217	20:16:08	aa51d807-88ad-4f5f-b478-399359ba6f24	TypeError: Cannot read properties of undefined (reading 'firstname')
+20260218	23:19:04	d28a1ecf-d92c-419a-9605-93c2ce0f124f	TypeError: Employee.finOne is not a function
